@@ -1,7 +1,11 @@
 Welcome to the WebMobile-2020Fall wiki!
+
 NAME: udaya byreddy
+
 Student ID: 16293204
+
 Web and mobile programming ICP1
+
 Introduction to web and mobile programming
 
 PROCEDURE:

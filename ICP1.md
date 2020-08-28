@@ -19,10 +19,28 @@ PROCEDURE:
 
 2.
 
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-2/Capture4.PNG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE2.jpg)
 
 3.
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-2/Capture6.PNG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE3.jpg)
 
 4.
-![](https://github.com/udayabyreddy/ASE/blob/master/LAB-2/Capture7.PNG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE4.jpg)
+
+5.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE5.jpg)
+
+6.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE6.jpg)
+
+7.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE7.jpg)
+
+8.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE8.jpg)
+
+9.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE9.jpg)
+
+10.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/documentation/ICP1%20IMAGE10.jpg)

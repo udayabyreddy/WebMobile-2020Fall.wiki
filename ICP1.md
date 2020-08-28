@@ -11,9 +11,13 @@ Introduction to web and mobile programming
 PROCEDURE:
 
 1.installed webstorm and created index.html.
+
 2.created Github and cloned repository from local folder.
+
 3.Created a branch for repository and made a pull request.
+
 4.Created an sample issue and described the pull request. 
+
 5.Created both source and documentation folders with all screen shots.
 
 

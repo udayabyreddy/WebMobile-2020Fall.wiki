@@ -17,7 +17,7 @@ PROCEDURE:
 3. developing a web page for hangman game.
 
 
-
+screenshots are below
 
 
 1. below is screenshot of hover.html which has code for hovering in webpage.

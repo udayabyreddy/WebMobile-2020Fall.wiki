@@ -4,73 +4,70 @@ NAME: udaya byreddy
 
 Student ID: 16293204
 
-Web and mobile programming ICP3
+Web and mobile programming ICP4
 
-Created a game web page and responsive webpage
+Created a webpage having hovering and github links info website
 
 PROCEDURE:
 
-1.Using webstorm created a index.html page which contains rock paper and scissors game.
+1.Using webstorm created a index.html page which contains github info with links.
 
-2. The game will be played by the user and computer. 
+2. another webpage which contains hovering. 
 
-3. After user selects the computer randomly selects and based on that winner will be declared.
-
-4. If user and computer selects same option its a tie.
-
-5.Created a responsive web page with different size boxes and assignment links below.
+3. developing a web page for hangman game.
 
 
 
-1. creating a webpage using java script for rock paper and scissors.
+
+1. below is screenshot of hover.html which has code for hovering in webpage.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture1.JPG)
 
 
-2. below is the screen shot of code for game where user choice and computer choice is compared and decides the winner.
+2. below is the screen shot of code java script for the same.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture2.JPG)
 
-3. below is the code for storing computer choice and user choice.
+3. below is screenshot of front end display before hovering any image.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture3.JPG)
 
 
-4. below is front end display for game.
+4. below is front end display for hovering first image when curser is placed on first image.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture4.JPG)
 
 
-5. below is the screen shot when computer wins the game between user and computer.
+5. below is front end display for hovering second image when curser is placed on second image.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture5.JPG)
 
 
-6. below is the screen shot when user wins the game between user and computer.
+6. below is front end display for hovering third image when curser is placed on third image.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture6.JPG)
 
 
-7. below is the screen shot when its a tie between user and computer.
+7. below is the screen shot of code for github links info display.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture7.JPG)
 
 
-8. Below is the screen shot for alert that displays what computer selects.
+8. Below is the screen shot of java script of github links page.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture8.JPG)
 
 
-9. Below image shows code for responsive web page.
+9. Below image shows front end display of search page for github links.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture9.JPG)
 
 
-10. Below is the image for responsive web page with various boxes and link for web icps.
+10. Below is the image for gitlinks info. image shows name, id, github url and public repositories.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture10.JPG)
 
-11. Below is image front end display of responsive web page.
+11. Below is image of frontend display of hangman game.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP4/Documents/Capture11.JPG)
 

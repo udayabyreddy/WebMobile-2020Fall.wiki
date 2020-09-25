@@ -6,65 +6,64 @@ Student ID: 16293204
 
 Web and mobile programming ICP5
 
-Created a webpage having hovering and github links info website
+Created a basic To-do-list and countdown timer application using angular.
 
 PROCEDURE:
 
-1.Using webstorm created a index.html page which contains github info with links.
+1.Using angular created a basic application.
 
-2. another webpage which contains hovering. 
+2. Developed the application for both the to-di-list and the countdown timer. 
 
-3. developing a web page for hangman game.
 
 
 screenshots are below
 
 
-1. below is screenshot of hover.html which has code for hovering in webpage.
+1. below is screenshot of countdown timer html part.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture1.JPG)
 
 
-2. below is the screen shot of code java script for the same.
+2. below is the screen shot of script for the countdown timer part.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture2.JPG)
 
-3. below is screenshot of front end display before hovering any image.
+3. below is screenshot of to-do-list html part.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture3.JPG)
 
 
-4. below is front end display for hovering first image when curser is placed on first image.
+4. below is the screen shot of script for the to-do-list.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture4.JPG)
 
 
-5. below is front end display for hovering second image when curser is placed on second image.
+5. below is screenshot of script of app components.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture5.JPG)
 
 
-6. below is front end display for hovering third image when curser is placed on third image.
+6. below is screenshot for the output after compiling the application.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture6.JPG)
 
 
-7. below is the screen shot of code for github links info display.
+7. below is the screen shot while changing the countdown event.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture7.JPG)
 
 
-8. Below is the screen shot of java script of github links page.
+8. Below is the screen shot after changing the countdown event.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture8.JPG)
 
 
-9. Below image shows front end display of search page for github links.
+9. Below is the screen shot while adding a task.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture9.JPG)
 
 
-10. Below is the image for gitlinks info. image shows name, id, github url and public repositories.
+10. Below is the screenshot after adding the task.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP5/Documents/Capture10.JPG)
 

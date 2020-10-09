@@ -4,67 +4,65 @@ NAME: udaya byreddy
 
 Student ID: 16293204
 
-Web and mobile programming ICP5
+Web and mobile programming ICP6
 
-Created a webpage having hovering and github links info website
+Learnt about restful web services and angular services
 
 PROCEDURE:
 
-1.Using webstorm created a index.html page which contains github info with links.
+1.Creating an application in Angular which displays nearby restaurants
 
-2. another webpage which contains hovering. 
-
-3. developing a web page for hangman game.
+2. Creating an application in Angular which displays recipes 
 
 
 screenshots are below
 
 
-1. below is screenshot of hover.html which has code for hovering in webpage.
+1. below is screenshot is code for app module.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture1.JPG)
 
 
-2. below is the screen shot of code java script for the same.
+2. below is the screen shot of code of html for recipe list display 
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture2.JPG)
 
-3. below is screenshot of front end display before hovering any image.
+3. below is screenshot of code for nearby restaurants display html.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture3.JPG)
 
 
-4. below is front end display for hovering first image when curser is placed on first image.
+4. below is typescript code for searching reicpe.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture4.JPG)
 
 
-5. below is front end display for hovering second image when curser is placed on second image.
+5. below is typescript code for searching restaurants near by.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture5.JPG)
 
 
-6. below is front end display for hovering third image when curser is placed on third image.
+6. below is front end display for home page which has various option on top like search recipe and contact us.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture6.JPG)
 
 
-7. below is the screen shot of code for github links info display.
+7. below is the screen shot of front end display of search recipe.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture7.JPG)
 
 
-8. Below is the screen shot of java script of github links page.
+8. Below is the screen shot of list of recipes of how to make.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture8.JPG)
 
 
-9. Below image shows front end display of search page for github links.
+9. Below image shows front end display of list of recipes and near by locations of where we can find them.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture9.JPG)
 
 
-10. Below is the image for gitlinks info. image shows name, id, github url and public repositories.
+10. Below is the image for contact info page.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP6/Documentation/Capture10.JPG)
 

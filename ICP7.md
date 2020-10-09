@@ -21,52 +21,52 @@ screenshots are below
 
 
 1. below is screenshot of hover.html which has code for hovering in webpage.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture1.JPG)
+   
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture1.JPG)
 
 
 2. below is the screen shot of code java script for the same.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture2.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture2.JPG)
 
 3. below is screenshot of front end display before hovering any image.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture3.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture3.JPG)
 
 
 4. below is front end display for hovering first image when curser is placed on first image.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture4.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture4.JPG)
 
 
 5. below is front end display for hovering second image when curser is placed on second image.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture5.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture5.JPG)
 
 
 6. below is front end display for hovering third image when curser is placed on third image.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture6.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture6.JPG)
 
 
 7. below is the screen shot of code for github links info display.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture7.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture7.JPG)
 
 
 8. Below is the screen shot of java script of github links page.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture8.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture8.JPG)
 
 
 9. Below image shows front end display of search page for github links.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture9.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture9.JPG)
 
 
 10. Below is the image for gitlinks info. image shows name, id, github url and public repositories.
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documents/Capture10.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture10.JPG)
 
 
 

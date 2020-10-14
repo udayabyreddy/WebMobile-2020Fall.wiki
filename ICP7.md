@@ -4,67 +4,62 @@ NAME: udaya byreddy
 
 Student ID: 16293204
 
-Web and mobile programming ICP5
+Web and mobile programming ICP7
 
-Created a webpage having hovering and github links info website
+In this web icp learnt about MEAN stack and mongo db.
 
 PROCEDURE:
 
-1.Using webstorm created a index.html page which contains github info with links.
+To develop a library management system where the user can be added and viewed the books from the collection of books in the library.
 
-2. another webpage which contains hovering. 
-
-3. developing a web page for hangman game.
+screenshots are below for the same.
 
 
-screenshots are below
-
-
-1. below is screenshot of hover.html which has code for hovering in webpage.
+1. below is screenshot for code of book details html.
    
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture1.JPG)
 
 
-2. below is the screen shot of code java script for the same.
+2. below is the screen shot of code for updating and deleting books services.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture2.JPG)
 
-3. below is screenshot of front end display before hovering any image.
+3. below is screenshot of code for editing a book.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture3.JPG)
 
 
-4. below is front end display for hovering first image when curser is placed on first image.
+4. below is image of code for update and delete functionality.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture4.JPG)
 
 
-5. below is front end display for hovering second image when curser is placed on second image.
+5. below is front end display when an entry is already there.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture5.JPG)
 
 
-6. below is front end display for hovering third image when curser is placed on third image.
+6. below is front end display for adding a book into the library.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture6.JPG)
 
 
-7. below is the screen shot of code for github links info display.
+7. below is the screen shot after adding the details.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture7.JPG)
 
 
-8. Below is the screen shot of java script of github links page.
+8. Below is the image of 2 books in the library.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture8.JPG)
 
 
-9. Below image shows front end display of search page for github links.
+9. Below image shows mongo db storage details after adding book.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture9.JPG)
 
 
-10. Below is the image for gitlinks info. image shows name, id, github url and public repositories.
+10. Below is the image for mongo db storage details after deleting a book.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP7/Documentation/Capture10.JPG)
 

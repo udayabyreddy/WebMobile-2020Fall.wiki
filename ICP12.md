@@ -68,14 +68,14 @@ screenshots are below for the same.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture12.JPG)
 
-13. below is front end display of sign in after creating the user.
+13. below is image of firebase database after adding the user.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture13.JPG)
 
-14. below is front end display of sign in after creating the user.
+14. below is front end display after adding user name and number.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture14.JPG)
 
-15. below is front end display of sign in after creating the user.
+15. below is front end display after deleting the user.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture15.JPG)

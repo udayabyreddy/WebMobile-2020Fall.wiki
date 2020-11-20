@@ -6,11 +6,11 @@ Student ID: 16293204
 
 Web and mobile programming ICP11
 
-In this web icp learnt about RESTFUL WEBSERVICES
+In this web icp learnt about Accessing android hardware
 
 PROCEDURE:
 
-To develop a earthquake app where it shows all details of recent earthquakes in particular location
+To develop a android app where we can access all Maps, Camera, Audio and Storage
 
 screenshots are below for the same.
 
@@ -41,7 +41,34 @@ screenshots are below for the same.
 
 6. below is front end display after clicking a link in the list of locations
 
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture6.JPG)
+
+7. below is front end display after clicking a link in the list of locations
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture7.JPG)
+
+8. below is front end display after clicking a link in the list of locations
+
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture8.JPG)
 
+9. below is front end display after clicking a link in the list of locations
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture9.JPG)
+
+10. below is front end display after clicking a link in the list of locations
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture10.JPG)
+
+11. below is front end display after clicking a link in the list of locations
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture11.JPG)
+
+12. below is front end display after clicking a link in the list of locations
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture12.JPG)
+
+13. below is front end display after clicking a link in the list of locations
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture13.JPG)
 
 

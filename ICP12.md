@@ -44,4 +44,14 @@ screenshots are below for the same.
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture6.JPG)
 
 
+7.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture7.JPG)
 
+8.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture8.JPG)
+
+9.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture9.JPG)
+
+10.
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP12/Documentation/Capture10.JPG)

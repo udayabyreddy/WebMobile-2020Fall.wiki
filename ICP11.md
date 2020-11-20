@@ -41,7 +41,7 @@ screenshots are below for the same.
 
 6. below is front end display after clicking a link in the list of locations
 
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture6.JPG)
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP11/Documentation/Capture8.JPG)
 
 
 

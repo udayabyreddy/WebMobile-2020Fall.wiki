@@ -6,76 +6,25 @@ Student ID: 16293204
 
 Web and mobile programming ICP13
 
-In this web icp learnt about Firebase and sq lite database operations.
-
+In this web icp learnt about Speech to text and text to speech assistance and creating a medical assistance app.
 PROCEDURE:
 
-To develop a firebase and sq lite app where it does all CRUD opertaions.
+To develop an app which contains speech to text medical assitance.
 
 screenshots are below for the same.
 
 
-1. below is screenshot for code for welcome activity of firebase which it contains signup or sign in options.
+1. below is screenshot for code for assistance of hello, what is your name and not feeling good.
    
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture1.JPG)
 
 
-2. below is the screen shot of code for sq lite which contains employee and employer options.
+2. below is the screen shot of code for assistance of time medicine and thankyou.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture2.JPG)
 
-3. below is screenshot of frontend display of adding a new employee.
+3. below is screenshot of frontend display of medical assistance app which it replies answers which are in green color and I asked questions in red color.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture3.JPG)
 
 
-4. below is image of employee after searching added to database.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture4.JPG)
-
-
-5. below is front end display after updating employee description details.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture5.JPG)
-
-
-6. below is front end display while adding new employer details to database.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture6.JPG)
-
-
-7.below is front end display of employer details in database.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture7.JPG)
-
-8. below is front end display while trying to update job description of employer.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture8.JPG)
-
-9. below is front end display after updating employer details.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture9.JPG)
-
-10. below is front end display of firebase.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture10.JPG)
-
-11. below is front end display of sign up of a user.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture11.JPG)
-
-12. below is front end display of sign in after creating the user.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture12.JPG)
-
-13. below is image of firebase database after adding the user.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture13.JPG)
-
-14. below is front end display after adding user name and number.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture14.JPG)
-
-15. below is front end display after deleting the user.
-
-![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture15.JPG)

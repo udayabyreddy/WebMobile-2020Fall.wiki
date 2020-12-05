@@ -27,4 +27,6 @@ screenshots are below for the same.
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture3.JPG)
 
+4. below is screenshot of frontend display of medical assistance app which it replies answers which are in green color and I asked questions in red color.
 
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP13/Documentation/Capture4.JPG)

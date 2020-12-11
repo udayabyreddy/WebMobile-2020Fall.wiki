@@ -6,43 +6,57 @@ Student ID: 16293204
 
 Web and mobile programming ICP14
 
-In this web icp learnt about Speech to text and text to speech assistance and creating a medical assistance app.
+In this web icp learnt about Notification, Calendar and creating APK file to publish apps to Google Play Store
 PROCEDURE:
 
-To develop an app which contains speech to text medical assitance.
+
 
 screenshots are below for the same.
 
 
-1. below is screenshot for code for assistance of hello, what is your name and not feeling good.
+1. below is screenshot for code for inserting calendar event.
    
+
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture1.JPG)
 
 
-2. below is the screen shot of code for assistance of time medicine and thankyou.
+2. below is screenshot for code for inserting and displaying calendar event.
+
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture2.JPG)
 
-3. below is screenshot of frontend display of medical assistance app which it replies answers which are in green color and I asked questions in red color.
+
+3. below is screenshot for code for inserting and displaying calendar event.
+
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture3.JPG)
 
-4. below is screenshot of frontend display of medical assistance app which it replies answers which are in green color and I asked questions in red color.
+
+4. below is screenshot of frontend display of my application calendar.
+
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture4.JPG)
 
-5.
+
+5. below is screenshot of frontend display of creating an event in calendar.
 
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture5.JPG)
 
-6.
+
+6. below is screenshot of frontend display of creating an event in calendar.
 
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture6.JPG)
 
-7.
+
+7. below is screenshot of frontend display of all created events in calendar.
 
 
 ![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture7.JPG)
 
+
+8. below is screenshot of frontend display of created event in calendar.
+
+
+![](https://github.com/udayabyreddy/WebMobile-2020Fall/blob/master/ICP14/Documentation/Capture8.JPG)
